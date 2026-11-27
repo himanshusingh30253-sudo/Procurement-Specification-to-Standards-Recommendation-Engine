@@ -1,0 +1,556 @@
+{
+ "n": 29,
+ "dbSize": 33,
+ "engine": {
+  "MAP": 0.9482758620689655,
+  "Recall@1": 0.8218390804597702,
+  "NDCG@1": 0.9655172413793104,
+  "Recall@3": 0.9482758620689655,
+  "NDCG@3": 0.9521774894057056,
+  "Recall@5": 0.9482758620689655,
+  "NDCG@5": 0.9521774894057056,
+  "meanListLength": 2.1379310344827585,
+  "precisionAt3": 0.7183908045977011
+ },
+ "baseline": {
+  "MAP": 0.9839080459770114,
+  "Recall@1": 0.8563218390804599,
+  "NDCG@1": 1,
+  "Recall@3": 0.9827586206896551,
+  "NDCG@3": 0.9838919993763326,
+  "Recall@5": 1,
+  "NDCG@5": 0.9920712308511359,
+  "meanListLength": 5.310344827586207,
+  "precisionAt3": 0.5459770114942529
+ },
+ "byType": {
+  "Detailed": {
+   "n": 15,
+   "engine": {
+    "MAP": 1,
+    "Recall@3": 1,
+    "NDCG@3": 1
+   },
+   "baseline": {
+    "MAP": 1,
+    "Recall@3": 1,
+    "NDCG@3": 1
+   }
+  },
+  "Partial": {
+   "n": 8,
+   "engine": {
+    "MAP": 1,
+    "Recall@3": 1,
+    "NDCG@3": 1
+   },
+   "baseline": {
+    "MAP": 0.9791666666666666,
+    "Recall@3": 1,
+    "NDCG@3": 0.9899650986435234
+   }
+  },
+  "Vocabulary-mismatch": {
+   "n": 6,
+   "engine": {
+    "MAP": 0.75,
+    "Recall@3": 0.75,
+    "NDCG@3": 0.7688578654609097
+   },
+   "baseline": {
+    "MAP": 0.9500000000000001,
+    "Recall@3": 0.9166666666666666,
+    "NDCG@3": 0.9355245321275764
+   }
+  }
+ },
+ "perQuery": [
+  {
+   "id": 1,
+   "type": "Detailed",
+   "product": "TMT reinforcement bars",
+   "relevant": [
+    "IS 1786"
+   ],
+   "engine_top3": [
+    "IS 1786",
+    "IS 456"
+   ],
+   "tfidf_top3": [
+    "IS 1786",
+    "IS 732",
+    "IS 1077"
+   ]
+  },
+  {
+   "id": 2,
+   "type": "Detailed",
+   "product": "Ordinary Portland Cement 43 grade",
+   "relevant": [
+    "IS 8112",
+    "IS 269"
+   ],
+   "engine_top3": [
+    "IS 269",
+    "IS 8112",
+    "IS 800"
+   ],
+   "tfidf_top3": [
+    "IS 269",
+    "IS 8112",
+    "IS 1489"
+   ]
+  },
+  {
+   "id": 3,
+   "type": "Detailed",
+   "product": "Portland pozzolana cement",
+   "relevant": [
+    "IS 1489"
+   ],
+   "engine_top3": [
+    "IS 1489",
+    "IS 269",
+    "IS 383"
+   ],
+   "tfidf_top3": [
+    "IS 1489",
+    "IS 269",
+    "IS 8112"
+   ]
+  },
+  {
+   "id": 4,
+   "type": "Detailed",
+   "product": "Burnt clay bricks",
+   "relevant": [
+    "IS 1077"
+   ],
+   "engine_top3": [
+    "IS 1077"
+   ],
+   "tfidf_top3": [
+    "IS 1077"
+   ]
+  },
+  {
+   "id": 5,
+   "type": "Detailed",
+   "product": "PVC insulated copper cable",
+   "relevant": [
+    "IS 694"
+   ],
+   "engine_top3": [
+    "IS 694",
+    "IS 732",
+    "IS 3043"
+   ],
+   "tfidf_top3": [
+    "IS 694",
+    "IS 732",
+    "IS 4985"
+   ]
+  },
+  {
+   "id": 6,
+   "type": "Detailed",
+   "product": "UPVC pipes",
+   "relevant": [
+    "IS 4985"
+   ],
+   "engine_top3": [
+    "IS 4985",
+    "IS 4984",
+    "IS 10500"
+   ],
+   "tfidf_top3": [
+    "IS 4985",
+    "IS 4984",
+    "IS 10500"
+   ]
+  },
+  {
+   "id": 7,
+   "type": "Detailed",
+   "product": "HDPE pipes",
+   "relevant": [
+    "IS 4984"
+   ],
+   "engine_top3": [
+    "IS 4984",
+    "IS 4985",
+    "IS 10500"
+   ],
+   "tfidf_top3": [
+    "IS 4984",
+    "IS 4985",
+    "IS 10500"
+   ]
+  },
+  {
+   "id": 8,
+   "type": "Detailed",
+   "product": "Solar photovoltaic module",
+   "relevant": [
+    "IS 14286"
+   ],
+   "engine_top3": [
+    "IS 14286"
+   ],
+   "tfidf_top3": [
+    "IS 14286"
+   ]
+  },
+  {
+   "id": 9,
+   "type": "Detailed",
+   "product": "Portable fire extinguisher",
+   "relevant": [
+    "IS 15683",
+    "IS 2190"
+   ],
+   "engine_top3": [
+    "IS 15683",
+    "IS 2190"
+   ],
+   "tfidf_top3": [
+    "IS 15683",
+    "IS 2190",
+    "IS 732"
+   ]
+  },
+  {
+   "id": 10,
+   "type": "Detailed",
+   "product": "Two wheeler helmet",
+   "relevant": [
+    "IS 4151"
+   ],
+   "engine_top3": [
+    "IS 4151"
+   ],
+   "tfidf_top3": [
+    "IS 4151",
+    "IS 3043",
+    "IS 15683"
+   ]
+  },
+  {
+   "id": 11,
+   "type": "Detailed",
+   "product": "Packaged drinking water bottles",
+   "relevant": [
+    "IS 14543"
+   ],
+   "engine_top3": [
+    "IS 14543",
+    "IS 10500"
+   ],
+   "tfidf_top3": [
+    "IS 14543",
+    "IS 10500",
+    "IS 4985"
+   ]
+  },
+  {
+   "id": 12,
+   "type": "Detailed",
+   "product": "Laptop computers",
+   "relevant": [
+    "IS 13252"
+   ],
+   "engine_top3": [
+    "IS 13252",
+    "IS 3043",
+    "IS 302"
+   ],
+   "tfidf_top3": [
+    "IS 13252",
+    "IS 3043",
+    "IS 302"
+   ]
+  },
+  {
+   "id": 13,
+   "type": "Detailed",
+   "product": "Hexagon head bolts and nuts",
+   "relevant": [
+    "IS 1363",
+    "IS 1367"
+   ],
+   "engine_top3": [
+    "IS 1363",
+    "IS 1367"
+   ],
+   "tfidf_top3": [
+    "IS 1363",
+    "IS 1367",
+    "IS 800"
+   ]
+  },
+  {
+   "id": 14,
+   "type": "Detailed",
+   "product": "Lithium battery cells",
+   "relevant": [
+    "IS 16046"
+   ],
+   "engine_top3": [
+    "IS 16046"
+   ],
+   "tfidf_top3": [
+    "IS 16046",
+    "IS 3043",
+    "IS 15683"
+   ]
+  },
+  {
+   "id": 15,
+   "type": "Detailed",
+   "product": "Structural steel plates and sections",
+   "relevant": [
+    "IS 2062",
+    "IS 800"
+   ],
+   "engine_top3": [
+    "IS 2062",
+    "IS 800",
+    "IS 1786"
+   ],
+   "tfidf_top3": [
+    "IS 2062",
+    "IS 800",
+    "IS 732"
+   ]
+  },
+  {
+   "id": 16,
+   "type": "Partial",
+   "product": "Rebar",
+   "relevant": [
+    "IS 1786"
+   ],
+   "engine_top3": [
+    "IS 1786"
+   ],
+   "tfidf_top3": [
+    "IS 1786",
+    "IS 800",
+    "IS 1239"
+   ]
+  },
+  {
+   "id": 17,
+   "type": "Partial",
+   "product": "Cement for plastering",
+   "relevant": [
+    "IS 269",
+    "IS 8112",
+    "IS 1489"
+   ],
+   "engine_top3": [
+    "IS 8112",
+    "IS 1489",
+    "IS 269"
+   ],
+   "tfidf_top3": [
+    "IS 8112",
+    "IS 269",
+    "IS 1489"
+   ]
+  },
+  {
+   "id": 18,
+   "type": "Partial",
+   "product": "Drinking water supply pipe",
+   "relevant": [
+    "IS 4984",
+    "IS 4985"
+   ],
+   "engine_top3": [
+    "IS 4984",
+    "IS 4985",
+    "IS 10500"
+   ],
+   "tfidf_top3": [
+    "IS 4984",
+    "IS 10500",
+    "IS 4985"
+   ]
+  },
+  {
+   "id": 19,
+   "type": "Partial",
+   "product": "Earthing for substation",
+   "relevant": [
+    "IS 3043"
+   ],
+   "engine_top3": [
+    "IS 3043",
+    "IS 13252",
+    "IS 302"
+   ],
+   "tfidf_top3": [
+    "IS 3043",
+    "IS 302",
+    "IS 13252"
+   ]
+  },
+  {
+   "id": 20,
+   "type": "Partial",
+   "product": "Diesel for generators",
+   "relevant": [
+    "IS 1460"
+   ],
+   "engine_top3": [
+    "IS 1460",
+    "IS 2796"
+   ],
+   "tfidf_top3": [
+    "IS 1460",
+    "IS 2796"
+   ]
+  },
+  {
+   "id": 21,
+   "type": "Partial",
+   "product": "Pressure vessel",
+   "relevant": [
+    "IS 2825"
+   ],
+   "engine_top3": [
+    "IS 2825"
+   ],
+   "tfidf_top3": [
+    "IS 2825"
+   ]
+  },
+  {
+   "id": 22,
+   "type": "Partial",
+   "product": "Plug and socket outlets",
+   "relevant": [
+    "IS 1293"
+   ],
+   "engine_top3": [
+    "IS 1293"
+   ],
+   "tfidf_top3": [
+    "IS 1293",
+    "IS 302"
+   ]
+  },
+  {
+   "id": 23,
+   "type": "Partial",
+   "product": "Ready mixed concrete",
+   "relevant": [
+    "IS 4926"
+   ],
+   "engine_top3": [
+    "IS 4926"
+   ],
+   "tfidf_top3": [
+    "IS 4926",
+    "IS 269",
+    "IS 456"
+   ]
+  },
+  {
+   "id": 24,
+   "type": "Vocabulary-mismatch",
+   "product": "Bars for strengthening slabs",
+   "relevant": [
+    "IS 1786"
+   ],
+   "engine_top3": [
+    "IS 1786"
+   ],
+   "tfidf_top3": [
+    "IS 1786",
+    "IS 269",
+    "IS 456"
+   ]
+  },
+  {
+   "id": 25,
+   "type": "Vocabulary-mismatch",
+   "product": "Motorbike head protection",
+   "relevant": [
+    "IS 4151"
+   ],
+   "engine_top3": [],
+   "tfidf_top3": [
+    "IS 4151",
+    "IS 1363"
+   ]
+  },
+  {
+   "id": 26,
+   "type": "Vocabulary-mismatch",
+   "product": "Earthquake resistant buildings",
+   "relevant": [
+    "IS 1893"
+   ],
+   "engine_top3": [
+    "IS 1893",
+    "IS 875",
+    "IS 456"
+   ],
+   "tfidf_top3": [
+    "IS 1893",
+    "IS 456",
+    "IS 800"
+   ]
+  },
+  {
+   "id": 27,
+   "type": "Vocabulary-mismatch",
+   "product": "Fire fighting cylinders",
+   "relevant": [
+    "IS 15683",
+    "IS 2190"
+   ],
+   "engine_top3": [
+    "IS 15683",
+    "IS 2190"
+   ],
+   "tfidf_top3": [
+    "IS 15683",
+    "IS 2190"
+   ]
+  },
+  {
+   "id": 28,
+   "type": "Vocabulary-mismatch",
+   "product": "Gasoline for cars",
+   "relevant": [
+    "IS 2796"
+   ],
+   "engine_top3": [
+    "IS 2796"
+   ],
+   "tfidf_top3": [
+    "IS 2796"
+   ]
+  },
+  {
+   "id": 29,
+   "type": "Vocabulary-mismatch",
+   "product": "Wire for home electrical connections",
+   "relevant": [
+    "IS 694",
+    "IS 732"
+   ],
+   "engine_top3": [
+    "IS 694"
+   ],
+   "tfidf_top3": [
+    "IS 694",
+    "IS 800",
+    "IS 3043"
+   ]
+  }
+ ]
+}
